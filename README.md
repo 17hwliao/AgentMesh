@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/17hwliao/AgentMesh/tree/master"><img alt="Source branch: master" src="https://img.shields.io/badge/source-master-72e5b2?style=flat&amp;color=72e5b2&amp;labelColor=555555" /></a>
   <a href="go.mod"><img alt="Go 1.26.11 or later" src="https://img.shields.io/badge/Go-1.26.11%2B-72e5b2?style=flat&amp;color=72e5b2&amp;labelColor=555555" /></a>
-  <a href="#project-license"><img alt="GNU GPL v3.0 only" src="https://img.shields.io/badge/license-GPL--3.0--only-72e5b2?style=flat&amp;color=72e5b2&amp;labelColor=555555" /></a>
+  <a href="#project-license"><img alt="Apache License 2.0" src="https://img.shields.io/badge/license-Apache--2.0-72e5b2?style=flat&amp;color=72e5b2&amp;labelColor=555555" /></a>
 </p>
 
 <p align="center">
@@ -124,4 +124,4 @@ Earlier stage records, commands, and evidence limits remain in the [archive](doc
 
 ## Project license
 
-The project source code is licensed under the [GNU General Public License v3.0 only](LICENSE) (`GPL-3.0-only`). Third-party dependencies retain their respective licenses.
+The project source code is licensed under the [Apache License 2.0](LICENSE) (`Apache-2.0`). Third-party dependencies retain their respective licenses.
